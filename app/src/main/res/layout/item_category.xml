@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:id="@+id/layout_category_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/text_category_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAllCaps="true"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/text_category_cashback"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/edit_category_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Category title"
+            android:textAllCaps="true"
+            android:visibility="gone" />
+
+        <EditText
+            android:id="@+id/edit_category_cashback"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Cashback, e.g. 5%"
+            android:visibility="gone" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
